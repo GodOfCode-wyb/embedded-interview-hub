@@ -1,19 +1,22 @@
 {
-  "generated_at": "2026-08-23T13:11:22.021918+00:00",
-  "candidate_count": 1056,
+  "generated_at": "2026-12-18T17:59:22.509092+00:00",
+  "candidate_count": 1628,
   "status_counts": {
-    "discovered": 546,
-    "out-of-scope": 7,
-    "reference-only": 503
+    "discovered": 796,
+    "out-of-scope": 9,
+    "promoted": 23,
+    "reference-only": 800
   },
   "provider_counts": {
     "github-code-search": 83,
-    "github-search": 286,
-    "gitlab-project-search": 500,
+    "github-search": 506,
+    "gitlab-project-search": 792,
+    "local-import": 13,
+    "public-link-discovery": 47,
     "stackexchange-search": 136,
     "unknown": 51
   },
-  "failure_count": 33,
+  "failure_count": 38,
   "failures": [
     {
       "feed": "Linux 驱动面试题",
@@ -144,8 +147,28 @@
       "error": "syntax error: line 1, column 0"
     },
     {
+      "feed": "GitHub 嵌入式面试文档",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "GitHub Linux 驱动面试文档",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
       "feed": "GitHub STM32 面试文档",
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "GitHub FreeRTOS 面试文档",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "GitHub Embedded Interview 文档",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "GitLab 公共 Interview 项目",
+      "error": "The read operation timed out"
     }
   ]
 }
